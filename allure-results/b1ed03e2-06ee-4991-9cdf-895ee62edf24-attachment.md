@@ -1,0 +1,448 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e7]:
+      - generic:
+        - generic:
+          - generic:
+            - button [ref=e8] [cursor=pointer]
+            - textbox "Search..." [ref=e9]
+        - link "pinterest" [ref=e10] [cursor=pointer]:
+          - /url: https://in.pinterest.com/globalsqa/
+        - link "twitter" [ref=e11] [cursor=pointer]:
+          - /url: https://twitter.com/Global_SQA
+        - link "linkedin" [ref=e12] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/globalsqa
+        - link "google" [ref=e13] [cursor=pointer]:
+          - /url: https://plus.google.com/103761557396023531439/posts
+        - link "facebook" [ref=e14] [cursor=pointer]:
+          - /url: https://facebook.com/globalsqa
+        - generic [ref=e16]: contact@globalsqa.com
+    - generic [ref=e19]:
+      - link "GlobalSQA" [ref=e22] [cursor=pointer]:
+        - /url: https://www.globalsqa.com/
+        - img "GlobalSQA" [ref=e23]
+      - generic [ref=e24]:
+        - list:
+          - listitem [ref=e25]:
+            - link "About" [ref=e26] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/about/
+          - listitem [ref=e27]:
+            - link "CheatSheets" [ref=e28] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/cheatsheets/
+          - listitem [ref=e29]:
+            - link "Free Ebooks" [ref=e30] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/free-ebooks/
+              - text: Free Ebooks
+          - listitem [ref=e32]:
+            - link "Tester’s Hub" [ref=e33] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/testers-hub/
+              - text: Tester’s Hub
+            - text:  
+          - listitem [ref=e35]:
+            - link "Contact Us" [ref=e36] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/contact-us/
+    - text:    
+  - generic [ref=e37]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - link "Home" [ref=e43] [cursor=pointer]:
+          - /url: https://www.globalsqa.com/
+          - generic [ref=e44]: Home
+        - link "Demo Testing Site" [ref=e45] [cursor=pointer]:
+          - /url: https://www.globalsqa.com/demo-site/
+          - generic [ref=e46]: Demo Testing Site
+        - link "DropDown Menu" [ref=e47] [cursor=pointer]:
+          - /url: https://www.globalsqa.com/demo-site/select-dropdown-menu/
+          - generic [ref=e48]: DropDown Menu
+      - heading "DropDown Menu" [level=1] [ref=e50]
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - heading "Interaction" [level=4] [ref=e56]
+          - list [ref=e58]:
+            - listitem [ref=e59]:
+              - link "Sortable" [ref=e60] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/sorting/
+                - generic [ref=e61]: Sortable
+            - listitem [ref=e62]:
+              - link "Drag And Drop" [ref=e63] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/draganddrop/
+                - generic [ref=e64]: Drag And Drop
+            - listitem [ref=e65]:
+              - link "Select Elements" [ref=e66] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/select-elements/
+                - generic [ref=e67]: Select Elements
+            - listitem [ref=e68]:
+              - link "Draggable Boxes" [ref=e69] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/draggableboxes/
+                - generic [ref=e70]: Draggable Boxes
+            - listitem [ref=e71]:
+              - link "DropDown Menu" [ref=e72] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/select-dropdown-menu/
+                - generic [ref=e73]: DropDown Menu
+        - generic [ref=e74]:
+          - heading "Widgets" [level=4] [ref=e75]
+          - list [ref=e77]:
+            - listitem [ref=e78]:
+              - link "Tooltip" [ref=e79] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/tooltip/
+                - generic [ref=e80]: Tooltip
+            - listitem [ref=e81]:
+              - link "Sliders" [ref=e82] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/sliders/
+                - generic [ref=e83]: Sliders
+            - listitem [ref=e84]:
+              - link "Spinner" [ref=e85] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/spinner/
+                - generic [ref=e86]: Spinner
+            - listitem [ref=e87]:
+              - link "DatePicker" [ref=e88] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/datepicker/
+                - generic [ref=e89]: DatePicker
+            - listitem [ref=e90]:
+              - link "Progress Bar" [ref=e91] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/progress-bar/
+                - generic [ref=e92]: Progress Bar
+            - listitem [ref=e93]:
+              - link "Dialog Boxes" [ref=e94] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/dialog-boxes/
+                - generic [ref=e95]: Dialog Boxes
+            - listitem [ref=e96]:
+              - link "Auto Complete" [ref=e97] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/auto-complete/
+                - generic [ref=e98]: Auto Complete
+            - listitem [ref=e99]:
+              - link "Accordion And Tabs" [ref=e100] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/demo-site/accordion-and-tabs/
+                - generic [ref=e101]: Accordion And Tabs
+        - iframe [ref=e103]:
+          
+        - generic [ref=e106]:
+          - heading "These are topics related to the article that might interest you" [level=2] [ref=e108]: Discover more
+          - link "Software Utilities" [ref=e109] [cursor=pointer]:
+            - generic "Software Utilities" [ref=e110]
+            - img [ref=e112]
+          - link "Software" [ref=e114] [cursor=pointer]:
+            - generic "Software" [ref=e115]
+            - img [ref=e117]
+          - link "Technical Reference" [ref=e119] [cursor=pointer]:
+            - generic "Technical Reference" [ref=e120]
+            - img [ref=e122]
+          - link "Programming" [ref=e124] [cursor=pointer]:
+            - generic "Programming" [ref=e125]
+            - img [ref=e127]
+          - link "Development Tools" [ref=e129] [cursor=pointer]:
+            - generic "Development Tools" [ref=e130]
+            - img [ref=e132]
+          - link "Software Development" [ref=e134] [cursor=pointer]:
+            - generic "Software Development" [ref=e135]
+            - img [ref=e137]
+          - link "Computer Science" [ref=e139] [cursor=pointer]:
+            - generic "Computer Science" [ref=e140]
+            - img [ref=e142]
+          - link "Web Design & Development" [ref=e144] [cursor=pointer]:
+            - generic "Web Design & Development" [ref=e145]
+            - img [ref=e147]
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - list [ref=e151]:
+            - tab "Select Country" [ref=e152] [cursor=pointer]
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - strong [ref=e157]: "Select country from below drop down list:"
+              - paragraph [ref=e158]:
+                - combobox [ref=e159]:
+                  - option "Afghanistan"
+                  - option "Åland Islands"
+                  - option "Albania"
+                  - option "Algeria"
+                  - option "American Samoa"
+                  - option "Andorra"
+                  - option "Angola"
+                  - option "Anguilla"
+                  - option "Antarctica"
+                  - option "Antigua and Barbuda"
+                  - option "Argentina"
+                  - option "Armenia"
+                  - option "Aruba"
+                  - option "Australia"
+                  - option "Austria"
+                  - option "Azerbaijan"
+                  - option "Bahamas"
+                  - option "Bahrain"
+                  - option "Bangladesh"
+                  - option "Barbados"
+                  - option "Belarus"
+                  - option "Belgium"
+                  - option "Belize"
+                  - option "Benin"
+                  - option "Bermuda"
+                  - option "Bhutan"
+                  - option "Bolivia, Plurinational State of"
+                  - option "Bonaire, Sint Eustatius and Saba"
+                  - option "Bosnia and Herzegovina"
+                  - option "Botswana"
+                  - option "Bouvet Island"
+                  - option "Brazil"
+                  - option "British Indian Ocean Territory"
+                  - option "Brunei Darussalam"
+                  - option "Bulgaria"
+                  - option "Burkina Faso"
+                  - option "Burundi"
+                  - option "Cambodia"
+                  - option "Cameroon"
+                  - option "Canada" [selected]
+                  - option "Cape Verde"
+                  - option "Cayman Islands"
+                  - option "Central African Republic"
+                  - option "Chad"
+                  - option "Chile"
+                  - option "China"
+                  - option "Christmas Island"
+                  - option "Cocos (Keeling) Islands"
+                  - option "Colombia"
+                  - option "Comoros"
+                  - option "Congo"
+                  - option "Congo, the Democratic Republic of the"
+                  - option "Cook Islands"
+                  - option "Costa Rica"
+                  - option "Côte d’Ivoire"
+                  - option "Croatia"
+                  - option "Cuba"
+                  - option "Curaçao"
+                  - option "Cyprus"
+                  - option "Czech Republic"
+                  - option "Denmark"
+                  - option "Djibouti"
+                  - option "Dominica"
+                  - option "Dominican Republic"
+                  - option "Ecuador"
+                  - option "Egypt"
+                  - option "El Salvador"
+                  - option "Equatorial Guinea"
+                  - option "Eritrea"
+                  - option "Estonia"
+                  - option "Ethiopia"
+                  - option "Falkland Islands (Malvinas)"
+                  - option "Faroe Islands"
+                  - option "Fiji"
+                  - option "Finland"
+                  - option "France"
+                  - option "French Guiana"
+                  - option "French Polynesia"
+                  - option "French Southern Territories"
+                  - option "Gabon"
+                  - option "Gambia"
+                  - option "Georgia"
+                  - option "Germany"
+                  - option "Ghana"
+                  - option "Gibraltar"
+                  - option "Greece"
+                  - option "Greenland"
+                  - option "Grenada"
+                  - option "Guadeloupe"
+                  - option "Guam"
+                  - option "Guatemala"
+                  - option "Guernsey"
+                  - option "Guinea"
+                  - option "Guinea-Bissau"
+                  - option "Guyana"
+                  - option "Haiti"
+                  - option "Heard Island and McDonald Islands"
+                  - option "Holy See (Vatican City State)"
+                  - option "Honduras"
+                  - option "Hong Kong"
+                  - option "Hungary"
+                  - option "Iceland"
+                  - option "India"
+                  - option "Indonesia"
+                  - option "Iran, Islamic Republic of"
+                  - option "Iraq"
+                  - option "Ireland"
+                  - option "Isle of Man"
+                  - option "Israel"
+                  - option "Italy"
+                  - option "Jamaica"
+                  - option "Japan"
+                  - option "Jersey"
+                  - option "Jordan"
+                  - option "Kazakhstan"
+                  - option "Kenya"
+                  - option "Kiribati"
+                  - option "Korea, Democratic People’s Republic of"
+                  - option "Korea, Republic of"
+                  - option "Kuwait"
+                  - option "Kyrgyzstan"
+                  - option "Lao People’s Democratic Republic"
+                  - option "Latvia"
+                  - option "Lebanon"
+                  - option "Lesotho"
+                  - option "Liberia"
+                  - option "Libya"
+                  - option "Liechtenstein"
+                  - option "Lithuania"
+                  - option "Luxembourg"
+                  - option "Macao"
+                  - option "Macedonia, the former Yugoslav Republic of"
+                  - option "Madagascar"
+                  - option "Malawi"
+                  - option "Malaysia"
+                  - option "Maldives"
+                  - option "Mali"
+                  - option "Malta"
+                  - option "Marshall Islands"
+                  - option "Martinique"
+                  - option "Mauritania"
+                  - option "Mauritius"
+                  - option "Mayotte"
+                  - option "Mexico"
+                  - option "Micronesia, Federated States of"
+                  - option "Moldova, Republic of"
+                  - option "Monaco"
+                  - option "Mongolia"
+                  - option "Montenegro"
+                  - option "Montserrat"
+                  - option "Morocco"
+                  - option "Mozambique"
+                  - option "Myanmar"
+                  - option "Namibia"
+                  - option "Nauru"
+                  - option "Nepal"
+                  - option "Netherlands"
+                  - option "New Caledonia"
+                  - option "New Zealand"
+                  - option "Nicaragua"
+                  - option "Niger"
+                  - option "Nigeria"
+                  - option "Niue"
+                  - option "Norfolk Island"
+                  - option "Northern Mariana Islands"
+                  - option "Norway"
+                  - option "Oman"
+                  - option "Pakistan"
+                  - option "Palau"
+                  - option "Palestinian Territory, Occupied"
+                  - option "Panama"
+                  - option "Papua New Guinea"
+                  - option "Paraguay"
+                  - option "Peru"
+                  - option "Philippines"
+                  - option "Pitcairn"
+                  - option "Poland"
+                  - option "Portugal"
+                  - option "Puerto Rico"
+                  - option "Qatar"
+                  - option "Réunion"
+                  - option "Romania"
+                  - option "Russian Federation"
+                  - option "Rwanda"
+                  - option "Saint Barthélemy"
+                  - option "Saint Helena, Ascension and Tristan da Cunha"
+                  - option "Saint Kitts and Nevis"
+                  - option "Saint Lucia"
+                  - option "Saint Martin (French part)"
+                  - option "Saint Pierre and Miquelon"
+                  - option "Saint Vincent and the Grenadines"
+                  - option "Samoa"
+                  - option "San Marino"
+                  - option "Sao Tome and Principe"
+                  - option "Saudi Arabia"
+                  - option "Senegal"
+                  - option "Serbia"
+                  - option "Seychelles"
+                  - option "Sierra Leone"
+                  - option "Singapore"
+                  - option "Sint Maarten (Dutch part)"
+                  - option "Slovakia"
+                  - option "Slovenia"
+                  - option "Solomon Islands"
+                  - option "Somalia"
+                  - option "South Africa"
+                  - option "South Georgia and the South Sandwich Islands"
+                  - option "South Sudan"
+                  - option "Spain"
+                  - option "Sri Lanka"
+                  - option "Sudan"
+                  - option "Suriname"
+                  - option "Svalbard and Jan Mayen"
+                  - option "Swaziland"
+                  - option "Sweden"
+                  - option "Switzerland"
+                  - option "Syrian Arab Republic"
+                  - option "Taiwan, Province of China"
+                  - option "Tajikistan"
+                  - option "Tanzania, United Republic of"
+                  - option "Thailand"
+                  - option "Timor-Leste"
+                  - option "Togo"
+                  - option "Tokelau"
+                  - option "Tonga"
+                  - option "Trinidad and Tobago"
+                  - option "Tunisia"
+                  - option "Turkey"
+                  - option "Turkmenistan"
+                  - option "Turks and Caicos Islands"
+                  - option "Tuvalu"
+                  - option "Uganda"
+                  - option "Ukraine"
+                  - option "United Arab Emirates"
+                  - option "United Kingdom"
+                  - option "United States"
+                  - option "United States Minor Outlying Islands"
+                  - option "Uruguay"
+                  - option "Uzbekistan"
+                  - option "Vanuatu"
+                  - option "Venezuela, Bolivarian Republic of"
+                  - option "Viet Nam"
+                  - option "Virgin Islands, British"
+                  - option "Virgin Islands, U.S."
+                  - option "Wallis and Futuna"
+                  - option "Western Sahara"
+                  - option "Yemen"
+                  - option "Zambia"
+                  - option "Zimbabwe"
+                - insertion [ref=e160]
+            - paragraph [ref=e161]
+        - paragraph [ref=e162]
+        - paragraph [ref=e163]
+  - generic [ref=e164]:
+    - generic [ref=e166]:
+      - generic [ref=e167]:
+        - heading "Footer Widget Area 1" [level=3] [ref=e168]
+        - paragraph [ref=e169]:
+          - link "Assign a widget to this area now." [ref=e170] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/wp-admin/widgets.php
+      - generic [ref=e171]:
+        - heading "Footer Widget Area 2" [level=3] [ref=e172]
+        - paragraph [ref=e173]:
+          - link "Assign a widget to this area now." [ref=e174] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/wp-admin/widgets.php
+      - generic [ref=e175]:
+        - heading "Footer Widget Area 3" [level=3] [ref=e176]
+        - paragraph [ref=e177]:
+          - link "Assign a widget to this area now." [ref=e178] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/wp-admin/widgets.php
+      - generic [ref=e179]:
+        - heading "Footer Widget Area 4" [level=3] [ref=e180]
+        - paragraph [ref=e181]:
+          - link "Assign a widget to this area now." [ref=e182] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/wp-admin/widgets.php
+    - generic [ref=e187]:
+      - link "pinterest" [ref=e188] [cursor=pointer]:
+        - /url: https://in.pinterest.com/globalsqa/
+      - link "twitter" [ref=e189] [cursor=pointer]:
+        - /url: https://twitter.com/Global_SQA
+      - link "linkedin" [ref=e190] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/globalsqa
+      - link "google" [ref=e191] [cursor=pointer]:
+        - /url: https://plus.google.com/103761557396023531439/posts
+      - link "facebook" [ref=e192] [cursor=pointer]:
+        - /url: https://facebook.com/globalsqa
+      - generic [ref=e193]:
+        - text: "Website Designed & Developed by :"
+        - link "GlobalSQA" [ref=e194] [cursor=pointer]:
+          - /url: https://www.globalsqa.com
+```
